@@ -1,5 +1,5 @@
 # Entry 3
-##### X/X/XX
+##### 12/20/26
 
 ## content
 The way that i came up with the ideas for each of my inventions for the freedom project is that i started to imagine what inventions will help me with art and things that will make it easier for other people to do as well. When thinking of these invention i also had to imagine why people would even use the invention for the website. Doing this has helped me a lot as i was able to see what more people can create when given these inventions to provide a faster, easier, and more accessible form of art. My design process lead me into making these tool inventions to be more freely accessible. When i finalized the things so that it will be easier for my website i had to first change the spelling mis takes that was left in my project, after that i had to add more details into the project so it would be very general and be more specific. These little changes helped me create a better project that will make it easier to create into a website.
