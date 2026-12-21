@@ -8,13 +8,9 @@ The sources that i used isn't just random website instead it is real things that
 ## EDP
 My **engineering design process** is that i am finished with the inventions, i am also done with the sources and links to the websites for people to use. The point i am on is that i started to check on which part of my project i need to fix and also need to improve so it specify what the website is going to be about. This will allow me have a easier time working on making the website, this not only will benefit me but will also benefit how it looks overall
 ## skills
-the
-
-
-
-
+the skills that i learned from the time that i worked on my project is that being specific with certain things can benefit a lot due to the fact that being specific will help me in the long run, I learned that the cleaner my project is the better its going to look. Grammar is also important because it makes your website look more professional and improves how you can do things better in the future.
 ## Professionalism
-
+I try to make my project more professional each time i work on it because i dont want it to look sloppy, when i went to go fix my project i made sure to check for any grammar mistakes and how i can improve my project. I shortened different parts of the project that was unnecessary and than added more information to make it specify  what it is trying to tell you. I took time to properly format each words so the images fit into the paragraphs. All this was done so it looks better and is improved, i believe i can continue to improve my project.
 
 
 [Previous](entry02.md) | [Next](entry04.md)
